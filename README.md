@@ -7,6 +7,7 @@ Kevin's personal [Claude Code](https://claude.com/claude-code) plugin marketplac
 | Plugin | Description |
 | --- | --- |
 | `andrej-karpathy-skills` | `karpathy-guidelines`: behavioral guidelines to reduce common LLM coding mistakes. Referenced from [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (MIT), pinned to a commit. |
+| `kskills` | Kevin's own skills, hosted here. `kwiki`: the method of his LLM wikis (`raw/`, `wiki/`, `AGENTS.md`; ingest, query, lint), after [Karpathy's LLM wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). |
 | `mattpocock-skills` | Matt Pocock's engineering, planning and writing skills (`tdd`, `diagnosing-bugs`, `code-review`, `grilling`, `to-spec`, `triage`, ...). Referenced from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT), pinned to a commit. |
 
 ## Activation
@@ -83,7 +84,7 @@ plugins/
 
 ## Adding a skill to an existing plugin
 
-Only for plugins hosted in this repository under `plugins/` (none yet; third-party plugins above live in
+Only for plugins hosted in this repository under `plugins/` (`kskills`; third-party plugins above live in
 their own repositories).
 
 1. Create `plugins/<plugin>/skills/<skill-name>/SKILL.md`:
@@ -147,7 +148,7 @@ or, inside Claude Code, `/plugin validate .`.
 
 ## Credits
 
-Both plugins are authored by third parties and only referenced from here:
+`kskills` is written here. The other two plugins are authored by third parties and only referenced from here:
 [mattpocock/skills](https://github.com/mattpocock/skills) (Matt Pocock) and
 [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills).
 See their repositories for the original work and licenses.
