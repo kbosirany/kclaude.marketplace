@@ -24,6 +24,11 @@
         "sha": "2c606141936f1eeef17fa3043a72095b4765b9c2"
       },
       "description": "Behavioral guidelines to reduce common LLM coding mistakes (Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution)"
+    },
+    {
+      "name": "kskills",
+      "source": "./plugins/kskills",
+      "description": "Kevin's own skills: kwiki, the method of his LLM wikis (raw/, wiki/, AGENTS.md; ingest, query, lint)"
     }
   ]
 }
