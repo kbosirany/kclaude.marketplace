@@ -76,7 +76,7 @@ sources:
   - raw/depots/krepo.json
 maj: 2026-12-05      # date de la dernière modification du fond
 statut: valide       # ou a-valider
-genere_par: R/render_wiki.R   # pages générées seulement
+genere_par: R/render_depots.R # pages générées seulement
 tags: []
 ---
 ```
@@ -107,7 +107,7 @@ répondre, et le met à jour à chaque ingestion.
 
 ## Dépôts (`wiki/depots/`)
 
-- [[vue-ensemble]] : carte des dépôts par famille (47 dépôts)
+- [[carte-des-depots]] : carte des dépôts par famille (48 dépôts)
 - [[kpkg.r]] : crée un package R avec mes conventions (maj 2026-12-05)
 ```
 
