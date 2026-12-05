@@ -1,7 +1,7 @@
 ---
 name: kwiki
 description: >-
-  Méthode des wikis LLM de Kevin (kwiki, kwiki.inrae) : couches raw/,
+  Méthode des wikis LLM de Kevin (kwiki.perso, kwiki.inrae) : couches raw/,
   wiki/, AGENTS.md. Use when ingesting a source into a wiki, answering a
   question from one, linting it, or creating a new wiki.
 ---
@@ -91,7 +91,7 @@ Liens :
 
 - dans un même wiki, `[[nom-de-page]]` ou `[[nom-de-page|texte]]` ;
 - d'un wiki vers un autre, chemin depuis la racine du coffre Obsidian :
-  `[[kwiki/wiki/depots/kpkg.r|kpkg.r]]` ;
+  `[[kwiki.perso/wiki/depots/kpkg.r|kpkg.r]]` ;
 - chaque page reçoit au moins un lien entrant (l'index compte).
 
 Diagrammes : blocs ` ```mermaid `, que GitHub, GitLab et Obsidian
@@ -179,16 +179,20 @@ Proposer ensuite les questions et sources qui combleraient les manques.
 Kevin tient deux wikis, séparés par la propriété des données et leur droit
 de stockage, pas par le sujet :
 
-- `kwiki`, privé sur GitHub : ce qui lui appartient ;
+- `kwiki.perso`, privé sur GitHub : ce qui lui appartient ;
 - `kwiki.inrae`, privé sur la forge INRAE : le contenu professionnel.
 
-Les deux sont des sous-dossiers d'un même coffre Obsidian. `.obsidian/`
-vit à la racine du coffre, hors des dépôts.
+« kwiki » nomme le système : ce skill et le coffre Obsidian. Le coffre
+est le dossier `kwiki/` sous la racine des clones (`D:\Git` sur Windows,
+`~/Git` sur Ubuntu) ; ce n'est pas un dépôt. Il contient les clones
+`kwiki.perso/` et `kwiki.inrae/`, et `.obsidian/`, hors des dépôts.
+Aucun chemin absolu n'entre dans un dépôt : un clone marche pareil sur
+chaque machine.
 
 Les liens vont dans un seul sens :
 
-- `kwiki.inrae` peut lier vers des pages de `kwiki` ;
-- `kwiki` nomme un élément pro (son nom, et ce que son `AGENTS.md`
+- `kwiki.inrae` peut lier vers des pages de `kwiki.perso` ;
+- `kwiki.perso` nomme un élément pro (son nom, et ce que son `AGENTS.md`
   autorise en plus) et s'arrête là : le contenu pro reste sur la forge,
   dans `kwiki.inrae`.
 
@@ -201,4 +205,4 @@ texte : une seule source par fait.
    `AGENTS.md` et `CLAUDE.md` (`@AGENTS.md`).
 2. Écrire l'`AGENTS.md` : le but, un renvoi à ce skill, les sections et
    leurs scripts, ce qui peut y entrer ou non, les décisions datées.
-3. Placer le clone dans le coffre Obsidian commun.
+3. Placer le clone dans le coffre `<racine>/kwiki/`.
